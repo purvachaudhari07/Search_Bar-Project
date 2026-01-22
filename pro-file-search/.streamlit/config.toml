@@ -1,0 +1,13 @@
+[server]
+# --- LAYER 3: CONCURRENCY CONTROL ---
+# Limit the number of concurrent threads to prevent RAM spikes.
+# If more users arrive, they are put in a queue (Waiting Room).
+maxThreads = 8
+
+# Prevents crashing the app with excessively large file uploads.
+maxUploadSize = 100
+
+[browser]
+# Keep the UI clean by hiding the "Main Menu" and "Deploy" button
+hideSidebarNav = true
+gatherUsageStats = false
